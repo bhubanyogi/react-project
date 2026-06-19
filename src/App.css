@@ -1,0 +1,77 @@
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#f4f6f9;
+}
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#1e293b;
+  padding:15px 30px;
+}
+
+.navbar h2{
+  color:white;
+}
+
+.navbar a{
+  color:white;
+  text-decoration:none;
+  margin-left:15px;
+}
+
+.container{
+  padding:40px;
+  min-height:80vh;
+}
+
+.card{
+  background:white;
+  padding:20px;
+  margin:15px 0;
+  border-radius:10px;
+  box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+button{
+  padding:10px 20px;
+  margin:10px;
+  cursor:pointer;
+}
+
+input{
+  padding:10px;
+  width:250px;
+}
+
+.footer{
+  text-align:center;
+  padding:20px;
+  background:#1e293b;
+  color:white;
+}
+.team-container{
+  display:flex;
+  gap:30px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.team-card{
+  width:300px;
+  background:white;
+  padding:20px;
+  border-radius:15px;
+  text-align:center;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.team-image{
+  width:180px;
+  height:180px;
+  border-radius:50%;
+  object-fit:cover;
+  margin-bottom:15px;
+}
